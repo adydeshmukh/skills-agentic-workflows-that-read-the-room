@@ -25,6 +25,7 @@ tools:
 engine:
   id: copilot
   copilot-sdk: true
+  model: auto
 safe-outputs:
   create-pull-request:
     title-prefix: "[github-info] "
